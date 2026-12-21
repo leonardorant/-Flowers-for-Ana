@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para você</title>
+<style>html,body{margin:0;height:100%;background:#040203}video{width:100%;height:100%;object-fit:contain;cursor:pointer}</style></head>
+<body><video id="v" src="animacao.mp4" autoplay muted playsinline></video>
+<script>
+const v=document.getElementById('v');
+v.onended=()=>{v.currentTime=4;v.play()};   // repete depois da abertura
+v.onclick=()=>{v.currentTime=0;v.play()};
+</script></body></html>
